@@ -1,0 +1,29 @@
+{
+  "name": "bookmarks-to-obsidian",
+  "description": "Import Chrome browser bookmarks into Obsidian as structured notes with PARA folder organization",
+  "owner": {
+    "name": "rdapple",
+    "email": "wanlvlake@qq.com"
+  },
+  "plugins": [
+    {
+      "name": "bookmarks-to-obsidian",
+      "source": "./skills/bookmarks-to-obsidian",
+      "description": "Parse Chrome bookmarks, fetch each URL's content, and create structured Obsidian notes with frontmatter organized by PARA folders (Inbox, Projects, Areas, Resources). Generates MOC index notes and a master index.",
+      "version": "1.0.0",
+      "author": {
+        "name": "rdapple"
+      },
+      "keywords": [
+        "bookmarks",
+        "obsidian",
+        "chrome",
+        "import",
+        "notes",
+        "PARA",
+        "knowledge-management"
+      ],
+      "category": "productivity"
+    }
+  ]
+}
